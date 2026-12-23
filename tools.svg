@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 117" width="1000" height="117" role="img">
+<title>Tools I use</title>
+<style>.panel{fill:#f3f6fa}.label{fill:#1f2937}.tools{fill:#425571}.line{stroke:#c5cfde}
+@media (prefers-color-scheme:dark){.panel{fill:#131e2e}.label{fill:#f0f6fc}.tools{fill:#bdcad9}.line{stroke:#374559}}</style>
+<rect class="panel" width="1000" height="117" rx="14"/>
+<g transform="translate(16 5) scale(.97)" font-family="Segoe UI,Arial,sans-serif">
+<path class="line" d="M337 10V98M658 10V98" />
+<g transform="translate(6 14)"><path d="M3 25V17M12 25V5M21 25V11M30 25V1" stroke="#0e9488" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="24" class="label" font-size="23" font-weight="bold">Data &amp; AI</text><text y="68" class="tools" font-size="21">Python · scikit-learn · ONNX</text></g><g transform="translate(363 14)"><path d="M2 7C2 -1 30 -1 30 7C30 15 2 15 2 7V24C2 32 30 32 30 24V7M2 15C2 23 30 23 30 15" stroke="#4784e4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="24" class="label" font-size="23" font-weight="bold">Backend</text><text y="68" class="tools" font-size="21">FastAPI · SQLite · .NET</text></g><g transform="translate(686 14)"><path d="M10 5L1 15L10 25M23 5L32 15L23 25M20 0L13 30" stroke="#9770e9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="24" class="label" font-size="23" font-weight="bold">Applications</text><text y="68" class="tools" font-size="21">Java · React · TypeScript</text></g></g>
+</svg>
