@@ -13,3 +13,5 @@ I help develop models for a biomedical testing device. My part of the project in
 I built [**RepoLens**](https://github.com/MuhammedHamzaOrak/RepoLens) to help developers find their way around unfamiliar Python projects. You can ask how something works and jump straight to the lines of code behind the answer. Everything runs locally.
 
 [RepoLens evaluation](https://github.com/MuhammedHamzaOrak/RepoLens/blob/main/docs/evaluation.md) · [Raw results](https://github.com/MuhammedHamzaOrak/RepoLens/blob/main/evaluation/results/latest.json)
+
+<img src="./mho.svg" width="100%" alt="MHO">
