@@ -13,8 +13,3 @@ I help develop models for a biomedical testing device. My part of the project in
 I built [**RepoLens**](https://github.com/MuhammedHamzaOrak/RepoLens) to help developers find their way around unfamiliar Python projects. You can ask how something works and jump straight to the lines of code behind the answer. Everything runs locally.
 
 [RepoLens evaluation](https://github.com/MuhammedHamzaOrak/RepoLens/blob/main/docs/evaluation.md) · [Raw results](https://github.com/MuhammedHamzaOrak/RepoLens/blob/main/evaluation/results/latest.json)
-
-## Team projects
-
-- [**Dijital Pusula**](https://github.com/MuhammedHamzaOrak/dijital-pusula) — My teammates and I built a web app that compares what you picked up your phone to do with what you ended up doing. [Watch the demo](https://github.com/user-attachments/assets/b73988e7-08e7-4909-bc92-69dac5448991)
-- [**TextEditor**](https://github.com/MuhammedHamzaOrak/TextEditor) — A Java Swing editor we built for class. We used the Memento pattern for undo and redo, and Observer to keep the word count up to date.
